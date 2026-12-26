@@ -9,7 +9,7 @@ The only Flash IC not included is the Microchip 25LC04AI (U39, on the top of the
 ## Larger board
 - **Winbond_25Q32FVSIG_1**: U4, on the top of the board located near the large heatsinked IC in the middle of the board. Probably the FPGA's firmware.
 - **Winbond_25Q32FVSIG_2**: U90, on the top of the board located near the front panel header/NXP IC. The USB/Main firmware.
-- **Winbond_25Q80DVSIG**: U55, on the bottom of the board located near the ethernet jack/ Probably the Valens firmware.
+- **Winbond_25Q80DVSIG**: U55, on the bottom of the board located near the ethernet jack. Probably the Valens firmware.
 
 ## Smaller board
 - **Winbond_25Q32FVSIG_3**: U24, located near the large CSK IC. The DSP/Audio firmware.
